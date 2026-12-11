@@ -1,249 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PV276VM1C3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PV276VM1C3');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anomaly Containment Protocol - Protocol Manual</title>
-    <meta name="description" content="Select your language to download the official Anomaly Containment Protocol game manual. Available in English, French, German, Spanish, Turkish, Polish, Japanese, Korean, Portuguese, and Italian.">
+    <title>Protocol Manual - Keep It Contained</title>
+    <meta name="description" content="Download the Keep It Contained protocol manual (PDF, about 1.4 MB) in 28 languages. The manual readers guide the player at the containment desk.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.keepitcontained.net/manuals.html">
-    <meta property="og:title" content="Anomaly Containment Protocol - Protocol Manual">
-    <meta property="og:description" content="Select your language to download the official Anomaly Containment Protocol game manual. Available in multiple languages.">
+    <link rel="canonical" href="https://keepitcontained.net/manuals.html">
+    <meta property="og:title" content="Protocol Manual - Keep It Contained">
+    <meta property="og:description" content="Download the Keep It Contained protocol manual in 28 languages.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.keepitcontained.net/manuals.html">
-    <meta property="og:image" content="https://www.keepitcontained.net/assets/game_title.png">
+    <meta property="og:url" content="https://keepitcontained.net/manuals.html">
+    <meta property="og:image" content="https://keepitcontained.net/assets/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Anomaly Containment Protocol - Protocol Manual">
-    <meta name="twitter:description" content="Select your language to download the official Anomaly Containment Protocol game manual. Available in multiple languages.">
-    <meta name="twitter:image" content="https://www.keepitcontained.net/assets/game_title.png">
+    <meta name="twitter:title" content="Protocol Manual - Keep It Contained">
+    <meta name="twitter:description" content="Download the Keep It Contained protocol manual in 28 languages.">
+    <meta name="twitter:image" content="https://keepitcontained.net/assets/og-image.jpg">
     <link rel="icon" type="image/png" href="assets/gameicon.png">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Roboto+Mono:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="css/style.css?v=20261211d">
+    <script src="js/consent.js?v=20261211d" defer></script>
 </head>
 
 <body>
 
 <!-- TOP BAR -->
-<div class="top-bar">
+<header class="top-bar">
     <div class="top-bar-inner">
-        <a href="index.html" class="top-logo logo-group">
-            <img src="assets/game_title.png" alt="Game Logo" class="game-logo">
+        <a href="index.html" class="logo-group" aria-label="Keep It Contained home">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="game-logo" width="509" height="223">
+            <span class="db-tag">KIC-DB // ARCHIVE</span>
         </a>
-        <nav class="top-nav">
-            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank">Buy Now</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="manuals.html">Manuals</a>
+        <nav class="top-nav" aria-label="Main">
             <a href="index.html#about">About</a>
+            <a href="manuals.html" aria-current="page">Manuals</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="nav-buy">Buy Now</a>
         </nav>
+    </div>
+</header>
+
+<!-- STATUS STRIP -->
+<div class="status-strip">
+    <div class="status-strip-inner">
+        <span class="status-item"><span class="status-dot dot-warn"></span>Containment: Elevated</span>
+        <span class="status-item"><span class="status-dot dot-ok"></span>Personnel: Authorized</span>
+        <span class="status-item"><span class="status-dot dot-alert"></span>Anomaly level: 3</span>
+        <span class="status-strip-right">Sector 7 — Deep Unit — Facility Alpha</span>
     </div>
 </div>
 
-<div class="container">
-    <h1>Select Language</h1>
+<main class="wrap">
+    <div class="page-head">
+        <p class="query">SELECT * FROM <b>protocol_manuals</b> ORDER BY id;</p>
+        <h1>Protocol Manual</h1>
+        <p class="sub manual-info">PDF · about 1.4 MB · 24 pages · <b>28 languages</b>. The manual readers guide the player at the desk.</p>
+    </div>
 
-    <div class="language-grid">
+    <section class="section record" aria-label="Manual languages">
+        <div class="record-head">
+            <span class="rid">Table · protocol_manuals</span>
+            <span class="meta">28 rows</span>
+        </div>
+        <div class="filter">
+            <label for="langFilter">WHERE language LIKE</label>
+            <input id="langFilter" type="search" placeholder="type a language…" autocomplete="off" spellcheck="false">
+            <span class="count" id="langCount">28 rows</span>
+        </div>
+        <table class="db-table lang-table">
+            <thead><tr><th scope="col">ID</th><th scope="col">Language</th><th scope="col">Code</th><th scope="col">Size</th><th scope="col" class="dl">File</th></tr></thead>
+            <tbody>
+                    <tr data-search="english english en">
+                        <td class="id">MN-01</td>
+                        <td><span class="lang"><img src="assets/flags/en.png" class="language-flag" alt="" width="44" height="29" loading="lazy">English</span></td>
+                        <td class="code">en</td>
+                        <td class="size">1.3 MB</td>
+                        <td class="dl"><a href="manuals/protocol_en.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="English" aria-label="Download the English manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="français french fr">
+                        <td class="id">MN-02</td>
+                        <td><span class="lang"><img src="assets/flags/fr.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Français</span></td>
+                        <td class="code">fr</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_fr.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="French" aria-label="Download the French manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="deutsch german de">
+                        <td class="id">MN-03</td>
+                        <td><span class="lang"><img src="assets/flags/de.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Deutsch</span></td>
+                        <td class="code">de</td>
+                        <td class="size">1.3 MB</td>
+                        <td class="dl"><a href="manuals/protocol_de.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="German" aria-label="Download the German manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="español spanish es">
+                        <td class="id">MN-04</td>
+                        <td><span class="lang"><img src="assets/flags/es.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Español</span></td>
+                        <td class="code">es</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_es.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Spanish" aria-label="Download the Spanish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="türkçe turkish tr">
+                        <td class="id">MN-05</td>
+                        <td><span class="lang"><img src="assets/flags/tr.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Türkçe</span></td>
+                        <td class="code">tr</td>
+                        <td class="size">1.3 MB</td>
+                        <td class="dl"><a href="manuals/protocol_tr.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Turkish" aria-label="Download the Turkish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="polski polish pl">
+                        <td class="id">MN-06</td>
+                        <td><span class="lang"><img src="assets/flags/pl.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Polski</span></td>
+                        <td class="code">pl</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_pl.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Polish" aria-label="Download the Polish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="日本語 japanese ja">
+                        <td class="id">MN-07</td>
+                        <td><span class="lang"><img src="assets/flags/ja.png" class="language-flag" alt="" width="44" height="29" loading="lazy">日本語</span></td>
+                        <td class="code">ja</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ja.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Japanese" aria-label="Download the Japanese manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="한국어 korean ko">
+                        <td class="id">MN-08</td>
+                        <td><span class="lang"><img src="assets/flags/ko.png" class="language-flag" alt="" width="44" height="29" loading="lazy">한국어</span></td>
+                        <td class="code">ko</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ko.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Korean" aria-label="Download the Korean manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="português portuguese pt">
+                        <td class="id">MN-09</td>
+                        <td><span class="lang"><img src="assets/flags/pt.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Português</span></td>
+                        <td class="code">pt</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_pt.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Portuguese" aria-label="Download the Portuguese manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="italiano italian it">
+                        <td class="id">MN-10</td>
+                        <td><span class="lang"><img src="assets/flags/it.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Italiano</span></td>
+                        <td class="code">it</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_it.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Italian" aria-label="Download the Italian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="русский russian ru">
+                        <td class="id">MN-11</td>
+                        <td><span class="lang"><img src="assets/flags/ru.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Русский</span></td>
+                        <td class="code">ru</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ru.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Russian" aria-label="Download the Russian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="العربية arabic ar">
+                        <td class="id">MN-12</td>
+                        <td><span class="lang"><img src="assets/flags/ar.png" class="language-flag" alt="" width="44" height="29" loading="lazy">العربية</span></td>
+                        <td class="code">ar</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ar.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Arabic" aria-label="Download the Arabic manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="简体中文 simplified chinese sc">
+                        <td class="id">MN-13</td>
+                        <td><span class="lang"><img src="assets/flags/sc.png" class="language-flag" alt="" width="44" height="29" loading="lazy">简体中文</span></td>
+                        <td class="code">sc</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_sc.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Simplified Chinese" aria-label="Download the Simplified Chinese manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="繁體中文 traditional chinese tc">
+                        <td class="id">MN-14</td>
+                        <td><span class="lang"><img src="assets/flags/tc.png" class="language-flag" alt="" width="44" height="29" loading="lazy">繁體中文</span></td>
+                        <td class="code">tc</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_tc.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Traditional Chinese" aria-label="Download the Traditional Chinese manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="bahasa indonesia indonesian in">
+                        <td class="id">MN-15</td>
+                        <td><span class="lang"><img src="assets/flags/in.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Bahasa Indonesia</span></td>
+                        <td class="code">in</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_in.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Indonesian" aria-label="Download the Indonesian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="nederlands dutch nl">
+                        <td class="id">MN-16</td>
+                        <td><span class="lang"><img src="assets/flags/nl.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Nederlands</span></td>
+                        <td class="code">nl</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_nl.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Dutch" aria-label="Download the Dutch manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="svenska swedish sv">
+                        <td class="id">MN-17</td>
+                        <td><span class="lang"><img src="assets/flags/sv.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Svenska</span></td>
+                        <td class="code">sv</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_sv.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Swedish" aria-label="Download the Swedish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="norsk norwegian no">
+                        <td class="id">MN-18</td>
+                        <td><span class="lang"><img src="assets/flags/no.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Norsk</span></td>
+                        <td class="code">no</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_no.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Norwegian" aria-label="Download the Norwegian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="dansk danish da">
+                        <td class="id">MN-19</td>
+                        <td><span class="lang"><img src="assets/flags/da.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Dansk</span></td>
+                        <td class="code">da</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_da.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Danish" aria-label="Download the Danish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="suomi finnish fi">
+                        <td class="id">MN-20</td>
+                        <td><span class="lang"><img src="assets/flags/fi.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Suomi</span></td>
+                        <td class="code">fi</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_fi.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Finnish" aria-label="Download the Finnish manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="ภาษาไทย thai th">
+                        <td class="id">MN-21</td>
+                        <td><span class="lang"><img src="assets/flags/th.png" class="language-flag" alt="" width="44" height="29" loading="lazy">ภาษาไทย</span></td>
+                        <td class="code">th</td>
+                        <td class="size">1.3 MB</td>
+                        <td class="dl"><a href="manuals/protocol_th.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Thai" aria-label="Download the Thai manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="tiếng việt vietnamese vi">
+                        <td class="id">MN-22</td>
+                        <td><span class="lang"><img src="assets/flags/vi.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Tiếng Việt</span></td>
+                        <td class="code">vi</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_vi.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Vietnamese" aria-label="Download the Vietnamese manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="українська ukrainian ua">
+                        <td class="id">MN-23</td>
+                        <td><span class="lang"><img src="assets/flags/ua.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Українська</span></td>
+                        <td class="code">ua</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ua.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Ukrainian" aria-label="Download the Ukrainian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="română romanian ro">
+                        <td class="id">MN-24</td>
+                        <td><span class="lang"><img src="assets/flags/ro.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Română</span></td>
+                        <td class="code">ro</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_ro.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Romanian" aria-label="Download the Romanian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="ελληνικά greek el">
+                        <td class="id">MN-25</td>
+                        <td><span class="lang"><img src="assets/flags/el.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Ελληνικά</span></td>
+                        <td class="code">el</td>
+                        <td class="size">1.5 MB</td>
+                        <td class="dl"><a href="manuals/protocol_el.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Greek" aria-label="Download the Greek manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="čeština czech cz">
+                        <td class="id">MN-26</td>
+                        <td><span class="lang"><img src="assets/flags/cz.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Čeština</span></td>
+                        <td class="code">cz</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_cz.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Czech" aria-label="Download the Czech manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="magyar hungarian hu">
+                        <td class="id">MN-27</td>
+                        <td><span class="lang"><img src="assets/flags/hu.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Magyar</span></td>
+                        <td class="code">hu</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_hu.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Hungarian" aria-label="Download the Hungarian manual (PDF)">PDF</a></td>
+                    </tr>
+                    <tr data-search="български bulgarian bg">
+                        <td class="id">MN-28</td>
+                        <td><span class="lang"><img src="assets/flags/bg.png" class="language-flag" alt="" width="44" height="29" loading="lazy">Български</span></td>
+                        <td class="code">bg</td>
+                        <td class="size">1.4 MB</td>
+                        <td class="dl"><a href="manuals/protocol_bg.pdf" class="dl-link" target="_blank" rel="noopener" data-manual="Bulgarian" aria-label="Download the Bulgarian manual (PDF)">PDF</a></td>
+                    </tr>
+            </tbody>
+        </table>
+        <p class="no-match" id="langNone">0 rows. No manual matches that language.</p>
+    </section>
 
-    <a href="manuals/protocol_en.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'English' });">
-        <img src="assets/flags/en.png" class="language-flag">
-        <span class="language-name">English</span>
-    </a>
+    <a href="index.html" class="back">Back to main page</a>
+</main>
 
-    <a href="manuals/protocol_fr.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'French' });">
-        <img src="assets/flags/fr.png" class="language-flag">
-        <span class="language-name">Français</span>
-    </a>
+<script src="js/manuals.js?v=20261211d" defer></script>
 
-    <a href="manuals/protocol_de.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'German' });">
-        <img src="assets/flags/de.png" class="language-flag">
-        <span class="language-name">Deutsch</span>
-    </a>
-
-    <a href="manuals/protocol_es.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Spanish' });">
-        <img src="assets/flags/es.png" class="language-flag">
-        <span class="language-name">Español</span>
-    </a>
-
-    <a href="manuals/protocol_tr.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Turkish' });">
-        <img src="assets/flags/tr.png" class="language-flag">
-        <span class="language-name">Türkçe</span>
-    </a>
-
-    <a href="manuals/protocol_pl.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Polish' });">
-        <img src="assets/flags/pl.png" class="language-flag">
-        <span class="language-name">Polski</span>
-    </a>
-
-    <a href="manuals/protocol_ja.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Japanese' });">
-        <img src="assets/flags/ja.png" class="language-flag">
-        <span class="language-name">日本語</span>
-    </a>
-
-    <a href="manuals/protocol_ko.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Korean' });">
-        <img src="assets/flags/ko.png" class="language-flag">
-        <span class="language-name">한국어</span>
-    </a>
-
-    <a href="manuals/protocol_pt.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Portuguese' });">
-        <img src="assets/flags/pt.png" class="language-flag">
-        <span class="language-name">Português</span>
-    </a>
-
-    <a href="manuals/protocol_it.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Italian' });">
-        <img src="assets/flags/it.png" class="language-flag">
-        <span class="language-name">Italiano</span>
-    </a>
-
-    <a href="manuals/protocol_ru.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Russian' });">
-        <img src="assets/flags/ru.png" class="language-flag">
-        <span class="language-name">Русский</span>
-    </a>
-
-    <a href="manuals/protocol_ar.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Arabic' });">
-        <img src="assets/flags/ar.png" class="language-flag">
-        <span class="language-name">العربية</span>
-    </a>
-
-    <a href="manuals/protocol_sc.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Simplified Chinese' });">
-        <img src="assets/flags/sc.png" class="language-flag">
-        <span class="language-name">简体中文</span>
-    </a>
-
-    <a href="manuals/protocol_tc.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Traditional Chinese' });">
-        <img src="assets/flags/tc.png" class="language-flag">
-        <span class="language-name">繁體中文</span>
-    </a>
-
-    <a href="manuals/protocol_in.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Indonesian' });">
-        <img src="assets/flags/in.png" class="language-flag">
-        <span class="language-name">Bahasa Indonesia</span>
-    </a>
-
-    <a href="manuals/protocol_nl.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Dutch' });">
-        <img src="assets/flags/nl.png" class="language-flag">
-        <span class="language-name">Nederlands</span>
-    </a>
-
-    <a href="manuals/protocol_sv.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Swedish' });">
-        <img src="assets/flags/sv.png" class="language-flag">
-        <span class="language-name">Svenska</span>
-    </a>
-
-    <a href="manuals/protocol_no.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Norwegian' });">
-        <img src="assets/flags/no.png" class="language-flag">
-        <span class="language-name">Norsk</span>
-    </a>
-
-    <a href="manuals/protocol_da.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Danish' });">
-        <img src="assets/flags/da.png" class="language-flag">
-        <span class="language-name">Dansk</span>
-    </a>
-
-    <a href="manuals/protocol_fi.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Finnish' });">
-        <img src="assets/flags/fi.png" class="language-flag">
-        <span class="language-name">Suomi</span>
-    </a>
-
-    <a href="manuals/protocol_th.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Thai' });">
-        <img src="assets/flags/th.png" class="language-flag">
-        <span class="language-name">ภาษาไทย</span>
-    </a>
-
-    <a href="manuals/protocol_vi.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Vietnamese' });">
-        <img src="assets/flags/vi.png" class="language-flag">
-        <span class="language-name">Tiếng Việt</span>
-    </a>
-
-    <a href="manuals/protocol_ua.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Ukrainian' });">
-        <img src="assets/flags/ua.png" class="language-flag">
-        <span class="language-name">Українська</span>
-    </a>
-
-    <a href="manuals/protocol_ro.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Romanian' });">
-        <img src="assets/flags/ro.png" class="language-flag">
-        <span class="language-name">Română</span>
-    </a>
-
-    <a href="manuals/protocol_el.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Greek' });">
-        <img src="assets/flags/el.png" class="language-flag">
-        <span class="language-name">Ελληνικά</span>
-    </a>
-
-    <a href="manuals/protocol_cz.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Czech' });">
-        <img src="assets/flags/cz.png" class="language-flag">
-        <span class="language-name">Čeština</span>
-    </a>
-
-    <a href="manuals/protocol_hu.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Hungarian' });">
-        <img src="assets/flags/hu.png" class="language-flag">
-        <span class="language-name">Magyar</span>
-    </a>
-
-    <a href="manuals/protocol_bg.pdf" class="language-card" target="_blank"
-       onclick="gtag('event', 'manual_download', { 'language': 'Bulgarian' });">
-        <img src="assets/flags/bg.png" class="language-flag">
-        <span class="language-name">Български</span>
-    </a>
-
-</div>
-
-    <a href="index.html" class="back">Back to Main Page</a>
-</div>
-
-<!-- GLOBAL FOOTER -->
+<!-- FOOTER -->
 <footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-left">
-            <img src="assets/game_title.png" alt="Game Logo" class="footer-logo">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="footer-logo" width="509" height="223">
             <span>© 2026 Triarch Interactive. All rights reserved.</span>
         </div>
         <div class="footer-right">
+            <a href="privacy.html" class="footer-btn">Privacy</a>
+            <a href="#" class="footer-btn" data-cookie-settings>Cookie Settings</a>
             <a href="contact.html" class="footer-btn">Contact</a>
             <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-               target="_blank"
+               target="_blank" rel="noopener"
                class="footer-btn buy-btn">
                 Buy Now
             </a>
         </div>
     </div>
 </footer>
-<script>
-    console.log("Manuals page loaded");
-    console.log("gtag type:", typeof gtag);
-</script>
 </body>
 </html>

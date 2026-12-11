@@ -1,76 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PV276VM1C3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PV276VM1C3');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Triarch Interactive | Keep It Contained Support</title>
     <meta name="description" content="Contact Triarch Interactive for support, business inquiries, licensing requests, or questions about the Keep It Contained co-op anomaly containment game.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.keepitcontained.net/contact.html">
+    <link rel="canonical" href="https://keepitcontained.net/contact.html">
     <meta property="og:title" content="Contact Triarch Interactive">
     <meta property="og:description" content="Support, business inquiries and licensing information for Keep It Contained.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.keepitcontained.net/contact.html">
-    <meta property="og:image" content="https://www.keepitcontained.net/assets/companylogo.png">
+    <meta property="og:url" content="https://keepitcontained.net/contact.html">
+    <meta property="og:image" content="https://keepitcontained.net/assets/companylogo.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Contact Triarch Interactive">
     <meta name="twitter:description" content="Support and business inquiries for Keep It Contained.">
-    <meta name="twitter:image" content="https://www.keepitcontained.net/assets/companylogo.png">
+    <meta name="twitter:image" content="https://keepitcontained.net/assets/companylogo.png">
     <link rel="icon" type="image/png" href="assets/gameicon.png">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Roboto+Mono:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="css/style.css?v=20261211d">
+    <script src="js/consent.js?v=20261211d" defer></script>
 </head>
 
 <body>
 
 <!-- TOP BAR -->
-<div class="top-bar">
+<header class="top-bar">
     <div class="top-bar-inner">
-        <a href="index.html" class="top-logo logo-group">
-            <img src="assets/game_title.png" alt="Game Logo" class="game-logo">
+        <a href="index.html" class="logo-group" aria-label="Keep It Contained home">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="game-logo" width="509" height="223">
+            <span class="db-tag">KIC-DB // ARCHIVE</span>
         </a>
-        <nav class="top-nav">
-            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank">Buy Now</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="manuals.html">Manuals</a>
+        <nav class="top-nav" aria-label="Main">
             <a href="index.html#about">About</a>
+            <a href="manuals.html">Manuals</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="nav-buy">Buy Now</a>
         </nav>
+    </div>
+</header>
+
+<!-- STATUS STRIP -->
+<div class="status-strip">
+    <div class="status-strip-inner">
+        <span class="status-item"><span class="status-dot dot-warn"></span>Containment: Elevated</span>
+        <span class="status-item"><span class="status-dot dot-ok"></span>Personnel: Authorized</span>
+        <span class="status-item"><span class="status-dot dot-alert"></span>Anomaly level: 3</span>
+        <span class="status-strip-right">Sector 7 — Deep Unit — Facility Alpha</span>
     </div>
 </div>
 
-<!-- PAGE CONTENT -->
-<div class="contact-wrapper">
-
-    <div class="contact-header">
-        <div class="contact-title">
-            Contact Us
-            <span>Triarch Interactive</span>
-        </div>
+<main class="wrap">
+    <div class="page-head">
+        <p class="query">SELECT * FROM <b>contacts</b> WHERE studio = 'Triarch Interactive';</p>
+        <h1>Contact</h1>
+        <p class="sub">Support, business and licensing · <b>3 records</b></p>
         <div class="contact-logo">
-            <img src="assets/companylogo.png">
-            <div>Triarch<br>Interactive</div>
+            <img src="assets/companylogo.png" alt="Triarch Interactive logo" width="40" height="40">
+            <span>Triarch Interactive</span>
         </div>
     </div>
 
-    <div class="contact-section">
-        <h2>Need Help?</h2>
+    <div class="contact-grid">
+        <section class="record contact-section" aria-labelledby="ct-1">
+            <div class="record-head">
+                <span class="rid" id="ct-1">CT-01 · Need Help?</span>
+                <span class="meta">Response: email</span>
+            </div>
+            <div class="record-body">
         <p>
             Found an issue or have a question about our games? We are happy to assist you!
             <br>You can reach us at
             <a href="mailto:triarchinteractive@gmail.com">triarchinteractive@gmail.com</a>.
         </p>
-    </div>
+            </div>
+        </section>
 
-    <div class="contact-section">
-        <h2>Business & Licensing</h2>
+        <section class="record contact-section" aria-labelledby="ct-2">
+            <div class="record-head">
+                <span class="rid" id="ct-2">CT-02 · Business & Licensing</span>
+                <span class="meta">Licensing</span>
+            </div>
+            <div class="record-body">
         <p>
             Non-commercial use is permitted for personal,
             educational, and internal events.
@@ -82,42 +95,50 @@
         <p>
             For business inquiries, licensing requests, or media use, please contact us via email.
         </p>
-    </div>
+            </div>
+        </section>
 
-    <div class="contact-section">
-        <h2>Join Us</h2>
+        <section class="record contact-section" aria-labelledby="ct-3">
+            <div class="record-head">
+                <span class="rid" id="ct-3">CT-03 · Join Us</span>
+                <span class="meta">Public channels</span>
+            </div>
+            <div class="record-body">
         <p>
             Follow us and become part of the containment initiative.
         </p>
         <div class="social-links">
-            <a href="https://discord.gg/mrexGmcX9n" target="_blank" class="social-box">
-                <img src="assets/icons/discord.png"> Discord
+            <a href="https://discord.gg/mrexGmcX9n" target="_blank" rel="noopener" class="social-box">
+                <img src="assets/icons/discord.png" alt="" width="15" height="15"> Discord
             </a>
-            <a href="https://www.linkedin.com/company/triarch-interactive/" target="_blank" class="social-box">
-                <img src="assets/icons/linkedin.png"> LinkedIn
+            <a href="https://www.linkedin.com/company/triarch-interactive/" target="_blank" rel="noopener" class="social-box">
+                <img src="assets/icons/linkedin.png" alt="" width="15" height="15"> LinkedIn
             </a>
-            <a href="https://www.instagram.com/triarchinteractive/" target="_blank" class="social-box">
-                <img src="assets/icons/instagram.png"> Instagram
+            <a href="https://www.instagram.com/triarchinteractive/" target="_blank" rel="noopener" class="social-box">
+                <img src="assets/icons/instagram.png" alt="" width="15" height="15"> Instagram
             </a>
-            <a href="https://www.tiktok.com/@triarchinteractive" target="_blank" class="social-box">
-                <img src="assets/icons/tiktok.png"> TikTok
+            <a href="https://www.tiktok.com/@triarchinteractive" target="_blank" rel="noopener" class="social-box">
+                <img src="assets/icons/tiktok.png" alt="" width="15" height="15"> TikTok
             </a>
         </div>
+            </div>
+        </section>
     </div>
+</main>
 
-</div>
-
-<!-- GLOBAL FOOTER -->
+<!-- FOOTER -->
 <footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-left">
-            <img src="assets/game_title.png" alt="Game Logo" class="footer-logo">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="footer-logo" width="509" height="223">
             <span>© 2026 Triarch Interactive. All rights reserved.</span>
         </div>
         <div class="footer-right">
+            <a href="privacy.html" class="footer-btn">Privacy</a>
+            <a href="#" class="footer-btn" data-cookie-settings>Cookie Settings</a>
             <a href="contact.html" class="footer-btn">Contact</a>
             <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-               target="_blank"
+               target="_blank" rel="noopener"
                class="footer-btn buy-btn">
                 Buy Now
             </a>

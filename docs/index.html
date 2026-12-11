@@ -1,260 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PV276VM1C3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-PV276VM1C3');
-</script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keep It Contained - Triarch Interactive</title>
-    <meta name="description" content="Authorized personnel only. This website accompanies the Keep It Contained game by Triarch Interactive.">
+    <meta name="description" content="Keep It Contained is a co-op anomaly containment game by Triarch Interactive. One player works the containment desk, the others read the protocol manual. Talk fast, keep it contained.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.keepitcontained.net/">
+    <link rel="canonical" href="https://keepitcontained.net/">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Triarch Interactive",
-      "url": "https://www.keepitcontained.net/",
-      "logo": "https://www.keepitcontained.net/assets/companylogo.png"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Triarch Interactive",
+          "url": "https://keepitcontained.net/",
+          "logo": "https://keepitcontained.net/assets/companylogo.png",
+          "sameAs": [
+            "https://www.linkedin.com/company/triarch-interactive/",
+            "https://www.instagram.com/triarchinteractive/",
+            "https://www.tiktok.com/@triarchinteractive"
+          ]
+        },
+        {
+          "@type": "VideoGame",
+          "name": "Keep It Contained",
+          "url": "https://keepitcontained.net/",
+          "image": "https://keepitcontained.net/assets/og-image.jpg",
+          "genre": ["Co-op", "Puzzle", "Party"],
+          "playMode": "CoOp",
+          "gamePlatform": "PC",
+          "publisher": { "@type": "Organization", "name": "Triarch Interactive" },
+          "offers": { "@type": "Offer", "url": "https://store.steampowered.com/app/4251090/Keep_It_Contained/" }
+        }
+      ]
     }
     </script>
     <meta property="og:title" content="Keep It Contained - Triarch Interactive">
-    <meta property="og:description" content="Authorized personnel only. This website accompanies the Keep It Contained game by Triarch Interactive.">
+    <meta property="og:description" content="A co-op anomaly containment game. One player at the desk, the others with the manual. Talk fast, keep it contained.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.keepitcontained.net">
-    <meta property="og:image" content="https://www.keepitcontained.net/assets/game_title.png">
+    <meta property="og:url" content="https://keepitcontained.net/">
+    <meta property="og:image" content="https://keepitcontained.net/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Keep It Contained - Triarch Interactive">
-    <meta name="twitter:description" content="Authorized personnel only. This website accompanies the Keep It Contained game by Triarch Interactive.">
-    <meta name="twitter:image" content="https://www.keepitcontained.net/assets/game_title.png">
+    <meta name="twitter:description" content="A co-op anomaly containment game. One player at the desk, the others with the manual. Talk fast, keep it contained.">
+    <meta name="twitter:image" content="https://keepitcontained.net/assets/og-image.jpg">
     <link rel="icon" type="image/png" href="assets/gameicon.png">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Roboto+Mono:wght@300;400;500&display=swap">
+    <link rel="preload" as="image" href="assets/others/background.webp" media="(min-width: 901px)">
+    <link rel="preload" as="image" href="assets/others/background-mobile.webp" media="(max-width: 900px)">
+    <link rel="stylesheet" href="css/style.css?v=20261211d">
+    <script src="js/consent.js?v=20261211d" defer></script>
 </head>
 
 <body>
 
-<!-- TOP NAV BAR -->
-<div class="top-bar">
+<!-- TOP BAR -->
+<header class="top-bar">
     <div class="top-bar-inner">
-        <a href="index.html" class="top-logo logo-group">
-            <img src="assets/game_title.png" alt="Game Logo" class="game-logo">
+        <a href="index.html" class="logo-group" aria-label="Keep It Contained home">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="game-logo" width="509" height="223">
+            <span class="db-tag">KIC-DB // ARCHIVE</span>
         </a>
-        <nav class="top-nav">
-            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank">Buy Now</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="manuals.html">Manuals</a>
+        <nav class="top-nav" aria-label="Main">
             <a href="#about">About</a>
+            <a href="manuals.html">Manuals</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="nav-buy">Buy Now</a>
         </nav>
     </div>
-</div>
+</header>
 
 <!-- STATUS STRIP -->
 <div class="status-strip">
-    <div class="status-item">
-        <span class="status-dot dot-warn"></span>
-        Containment Status: Elevated
+    <div class="status-strip-inner">
+        <span class="status-item"><span class="status-dot dot-warn"></span>Containment: Elevated</span>
+        <span class="status-item"><span class="status-dot dot-ok"></span>Personnel: Authorized</span>
+        <span class="status-item"><span class="status-dot dot-alert"></span>Anomaly level: 3</span>
+        <span class="status-strip-right">Sector 7 — Deep Unit — Facility Alpha</span>
     </div>
-    <div class="status-item">
-        <span class="status-dot dot-ok"></span>
-        Personnel: Authorized
-    </div>
-    <div class="status-item">
-        <span class="status-dot dot-alert"></span>
-        Anomaly Level: 3
-    </div>
-    <span class="status-strip-right">SECTOR 7 — DEEP UNIT — FACILITY ALPHA</span>
 </div>
+
+<main>
 
 <!-- HERO -->
 <div class="header">
-    <span class="corner-mark tl">TRIARCH INTERACTIVE<br>FACILITY ALPHA</span>
-    <span class="corner-mark tr">CLEARANCE: LEVEL 3<br>AUTHORIZED ONLY</span>
-    <span class="corner-mark bl">REF: KIC-0042-A</span>
-    <span class="corner-mark br">DO NOT REPLICATE</span>
+    <span class="corner-mark tl">Triarch Interactive<br>Facility Alpha</span>
+    <span class="corner-mark tr">Live feed<br>Cam 03 // Desk</span>
+    <span class="corner-mark bl">Ref: KIC-0042-A</span>
+    <span class="corner-mark br">Do not replicate</span>
 
     <div class="header-inner">
-        <img src="assets/game_title.png" alt="Keep It Contained" class="title-image">
+        <h1 class="visually-hidden">Keep It Contained</h1>
+        <img src="assets/game_title.png" alt="Keep It Contained" class="title-image" width="509" height="223">
         <span class="studio-name">Triarch Interactive</span>
-        <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-            target="_blank"
-            class="header-demo">
-            DEMO NOW AVAILABLE ON STEAM
-        </a>
+        <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="btn btn-red header-demo">Now available on Steam</a>
     </div>
 </div>
 
-<!-- GAME INTRO -->
-<section class="game-intro" id="about">
-    <div class="game-intro-inner">
+<div class="wrap">
 
-        <div class="intro-text">
-            <h2>Co-op Anomaly Containment Experience</h2>
-            <p class="intro-description">
-                You are a field scientist stationed in a deep underground research facility.
-                A hostile anomaly is attempting to breach containment — and you are the last line of defense.
-                <br><br>
-                Coordinate with your fellow researchers outside the containment zone, analyze cryptic data,
-                solve high-pressure puzzles, and prevent a catastrophic escape before time runs out.
-                <br><br>
-                Precision, communication, and trust are your only tools.
-            </p>
-        </div>
-
-        <div class="intro-manual">
-            <h3>Protocol Manual</h3>
-            <a href="manuals.html" class="manual-btn">
-                Open Containment Protocol
-            </a>
-            <span class="manual-note">
-                Internal documentation for trained personnel only.
-            </span>
-            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-               target="_blank"
-               class="steam-btn">
-                <img src="assets/icons/steam.svg" alt="Steam">
-                Download on Steam
-            </a>
-        </div>
-
-    </div>
-</section>
-
-<!-- GAME DETAILS -->
-<section class="game-details">
-    <div class="game-details-inner">
-
-        <div class="details-slideshow">
-            <img src="assets/screenshots/screenshot01.png" class="slide active" alt="Gameplay 1">
-            <img src="assets/screenshots/screenshot02.png" class="slide" alt="Gameplay 2">
-            <img src="assets/screenshots/screenshot03.png" class="slide" alt="Gameplay 3">
-            <img src="assets/screenshots/screenshot04.png" class="slide" alt="Gameplay 4">
-            <img src="assets/screenshots/screenshot05.png" class="slide" alt="Gameplay 5">
-            <img src="assets/screenshots/screenshot06.png" class="slide" alt="Gameplay 6">
-        </div>
-
-        <div class="details-text">
-            <h2>Game Highlights</h2>
-            <div class="detail-item">
-                <h3>Different Levels Every Time</h3>
-                <p>Each session offers new challenges and layouts to keep you on your toes.</p>
+    <!-- ABOUT -->
+    <section class="section game-intro" id="about" aria-labelledby="about-title">
+        <p class="query">SELECT * FROM <b>projects</b> WHERE id = 'KIC-0042';</p>
+        <div class="record">
+            <div class="record-head">
+                <span class="rid">Record KIC-0042 · Keep It Contained</span>
+                <span class="tag tag-green">Status: Released</span>
             </div>
-            <div class="detail-item">
-                <h3>Co-op Party Game</h3>
-                <p>Team up with friends to contain anomalies and survive together.</p>
-            </div>
-            <div class="detail-item">
-                <h3>Only One Copy Needed</h3>
-                <p>Invite friends to join without requiring multiple copies of the game.</p>
-            </div>
-            <div class="detail-item">
-                <h3>Increasing Difficulty</h3>
-                <p>The game becomes more challenging as you progress, testing your skills and teamwork.</p>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<script src="js/slideshow.js"></script>
-
-<!-- TRAILER + STEAM -->
-<div class="game-trailer">
-
-    <h2>Watch the Trailer</h2>
-
-    <div class="gameplay-video">
-        <video
-            autoplay
-            muted
-            loop
-            playsinline
-            disablepictureinpicture
-            controlslist="nodownload nofullscreen noremoteplayback"
-            oncontextmenu="return false;">
-            <source src="assets/videos/gameplaytrailer.mp4" type="video/mp4">
-        </video>
-    </div>
-
-    <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-       target="_blank"
-       class="steam-buy-btn">
-        <img src="assets/icons/steam.svg" alt="Steam Icon">
-        Buy Now on Steam
-    </a>
-
-    <!-- ART SECTION -->
-    <section class="art-section">
-        <div class="art-container">
-
-            <button class="art-arrow left" id="artPrev">&#10094;</button>
-
-            <div class="art-slider" id="artSlider">
-                <div class="art-track">
-                    <div class="art-item">
-                        <div class="poster-wrapper">
-                            <div class="trailer-poster" id="posterTrigger">
-                                <img src="assets/others/poster1.jpg"
-                                     alt="Scientist Propaganda Poster"
-                                     draggable="false"
-                                     oncontextmenu="return false;">
-                            </div>
-                            <div class="poster-caption">
-                                <h4>Scientist Propaganda Poster</h4>
-                                <span>by @nicotinehound</span>
-                            </div>
-                        </div>
+            <div class="game-intro-inner">
+                <div class="intro-text">
+                    <h2 class="section-title" id="about-title">Co-op anomaly containment</h2>
+                    <div class="intro-description">
+                        <p>You are a field scientist stationed in a deep underground research facility.
+                        A hostile anomaly is trying to breach containment, and <strong>you are the last line of defense</strong>.</p>
+                        <p>Coordinate with your fellow researchers outside the containment zone, analyze cryptic data,
+                        solve high-pressure puzzles and stop a catastrophic escape before time runs out.</p>
+                        <p>Precision, communication and trust are your only tools.</p>
                     </div>
                 </div>
+                <div class="intro-manual">
+                    <dl class="kv">
+                        <dt>Players</dt><dd>1 at the desk + team with the manual</dd>
+                        <dt>Genre</dt><dd>Co-op · Puzzle · Party</dd>
+                        <dt>Platform</dt><dd>PC (Steam)</dd>
+                        <dt>Developer</dt><dd>Triarch Interactive</dd>
+                    </dl>
+                    <a href="manuals.html" class="btn btn-cream btn-block">Open protocol manual</a>
+                    <span class="manual-note">Internal documentation for trained personnel only.</span>
+                    <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="btn btn-block">
+                        <img src="assets/icons/steam.svg" alt="" width="17" height="17">
+                        Get it on Steam
+                    </a>
+                </div>
             </div>
-
-            <button class="art-arrow right" id="artNext">&#10095;</button>
-
         </div>
     </section>
 
-    <!-- POSTER MODAL -->
-    <div class="poster-modal" id="posterModal">
-        <div class="poster-modal-inner">
-            <img src="assets/others/poster1.jpg" alt="Scientist Propaganda Poster">
-        </div>
-    </div>
+    <!-- FEED + HIGHLIGHTS -->
+    <section class="section game-details" aria-labelledby="highlights-title">
+        <p class="query">SELECT * FROM <b>surveillance</b> JOIN <b>highlights</b> ON project = 'KIC-0042';</p>
+        <div class="game-details-inner">
+            <div class="record">
+                <div class="record-head">
+                    <span class="rid">Feed · Containment desk</span>
+                    <span class="meta">9 frames · click to advance</span>
+                </div>
+                <div class="details-slideshow" role="button" tabindex="0" aria-label="Gameplay screenshots, click for the next one">
+                    <div class="feed-overlay" aria-hidden="true"><span>CAM 03</span><span class="rec">REC</span></div>
+                <img src="assets/screenshots/screenshot01.webp" class="slide active" alt="Gameplay screenshot 1" width="1280" height="720">
+                <img src="assets/screenshots/screenshot02.webp" class="slide" alt="Gameplay screenshot 2" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot03.webp" class="slide" alt="Gameplay screenshot 3" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot04.webp" class="slide" alt="Gameplay screenshot 4" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot05.webp" class="slide" alt="Gameplay screenshot 5" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot06.webp" class="slide" alt="Gameplay screenshot 6" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot07.webp" class="slide" alt="Gameplay screenshot 7" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot08.webp" class="slide" alt="Gameplay screenshot 8" width="1280" height="720" loading="lazy">
+                <img src="assets/screenshots/screenshot09.webp" class="slide" alt="Gameplay screenshot 9" width="1280" height="720" loading="lazy">
+                </div>
+            </div>
 
-    <!-- DISCORD CTA -->
-    <div class="discord-cta">
-        <h3>Join the Containment Team</h3>
-        <p>
-            Become part of our growing community.
-            Get updates, share feedback, and connect with other researchers.
-        </p>
-        <a href="https://discord.gg/mrexGmcX9n"
-           target="_blank"
-           class="discord-btn">
-            <img src="assets/icons/discord.png" alt="Discord">
-            Join Our Discord
-        </a>
-    </div>
+            <div class="record details-text">
+                <div class="record-head">
+                    <span class="rid" id="highlights-title">Table · Highlights</span>
+                    <span class="meta">4 rows</span>
+                </div>
+                <table class="db-table">
+                    <thead><tr><th scope="col">ID</th><th scope="col">Entry</th></tr></thead>
+                    <tbody>
+                        <tr><td class="id">HL-01</td><td><h3>Different levels every time</h3><p>Each session brings new challenges and layouts to keep you on your toes.</p></td></tr>
+                        <tr><td class="id">HL-02</td><td><h3>Co-op party game</h3><p>Team up with friends to contain anomalies and survive together.</p></td></tr>
+                        <tr><td class="id">HL-03</td><td><h3>Only one copy needed</h3><p>Invite friends to join without them needing their own copy of the game.</p></td></tr>
+                        <tr><td class="id">HL-04</td><td><h3>Increasing difficulty</h3><p>The game gets harder as you progress, testing your skills and teamwork.</p></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAILER -->
+    <section class="section game-trailer" aria-labelledby="trailer-title">
+        <p class="query">PLAY <b>media</b>.trailer WHERE project = 'KIC-0042';</p>
+        <div class="record">
+            <div class="record-head">
+                <span class="rid" id="trailer-title">Media · Gameplay trailer</span>
+                <span class="meta">MP4 · 720p</span>
+            </div>
+            <div class="gameplay-video">
+                <video autoplay muted loop playsinline controls preload="metadata"
+                    poster="assets/videos/trailer-poster.webp"
+                    disablepictureinpicture
+                    controlslist="nodownload noremoteplayback"
+                    aria-label="Keep It Contained gameplay trailer">
+                    <source src="assets/videos/trailer-720.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+        <div class="trailer-actions">
+            <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/" target="_blank" rel="noopener" class="btn btn-red">
+                <img src="assets/icons/steam.svg" alt="" width="18" height="18">
+                Buy now on Steam
+            </a>
+        </div>
+    </section>
+
+    <!-- ART ARCHIVE -->
+    <section class="section art-section" aria-labelledby="art-title">
+        <p class="query">SELECT * FROM <b>art_archive</b> ORDER BY date DESC;</p>
+        <div class="record">
+            <div class="record-head">
+                <span class="rid" id="art-title">Archive · Community art</span>
+                <span class="meta">Click a poster to enlarge</span>
+            </div>
+            <div class="record-body">
+                <div class="art-container">
+                    <button class="art-arrow left" id="artPrev" aria-label="Previous artwork">&#10094;</button>
+                    <div class="art-slider" id="artSlider">
+                        <div class="art-track">
+                            <div class="art-item">
+                                <div class="poster-wrapper">
+                                    <div class="trailer-poster" role="button" tabindex="0"
+                                         aria-label="Open the poster full size"
+                                         data-full="assets/others/poster1-full.webp">
+                                        <img src="assets/others/poster1.webp"
+                                             alt="Scientist Propaganda Poster"
+                                             width="1000" height="1128"
+                                             loading="lazy"
+                                             draggable="false">
+                                    </div>
+                                    <div class="poster-caption">
+                                        <span class="tag tag-amber">ART-001</span>
+                                        <h4>Scientist Propaganda Poster</h4>
+                                        <dl class="kv">
+                                            <dt>Artist</dt><dd>@nicotinehound</dd>
+                                            <dt>Type</dt><dd>Poster · fan art</dd>
+                                            <dt>Clearance</dt><dd>Public</dd>
+                                        </dl>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="art-arrow right" id="artNext" aria-label="Next artwork">&#10095;</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- POSTER MODAL (the full image is loaded on first open) -->
+        <div class="poster-modal" id="posterModal">
+            <div class="poster-modal-inner">
+                <img alt="Scientist Propaganda Poster, full size">
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCORD -->
+    <section class="section discord-cta" aria-labelledby="discord-title">
+        <p class="query">INSERT INTO <b>personnel</b> VALUES ('you');</p>
+        <div class="record">
+            <div class="record-head">
+                <span class="rid">Recruitment · Containment team</span>
+                <span class="tag tag-green">Open</span>
+            </div>
+            <div class="record-body">
+                <div>
+                    <h3 id="discord-title">Join the containment team</h3>
+                    <p>Become part of our growing community. Get updates, share feedback and connect with other researchers.</p>
+                </div>
+                <a href="https://discord.gg/mrexGmcX9n" target="_blank" rel="noopener" class="btn btn-cream">
+                    <img src="assets/icons/discord.png" alt="" width="18" height="18">
+                    Join our Discord
+                </a>
+            </div>
+        </div>
+    </section>
 
 </div>
+</main>
+
+<script src="js/slideshow.js?v=20261211d" defer></script>
 
 <!-- FOOTER -->
 <footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-left">
-            <img src="assets/game_title.png" alt="Game Logo" class="footer-logo">
+            <img src="assets/game_title.png" alt="Keep It Contained" class="footer-logo" width="509" height="223">
             <span>© 2026 Triarch Interactive. All rights reserved.</span>
         </div>
         <div class="footer-right">
+            <a href="privacy.html" class="footer-btn">Privacy</a>
+            <a href="#" class="footer-btn" data-cookie-settings>Cookie Settings</a>
             <a href="contact.html" class="footer-btn">Contact</a>
             <a href="https://store.steampowered.com/app/4251090/Keep_It_Contained/"
-               target="_blank"
+               target="_blank" rel="noopener"
                class="footer-btn buy-btn">
                 Buy Now
             </a>
